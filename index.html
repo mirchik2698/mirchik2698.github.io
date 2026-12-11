@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ичикава — портфолио проектов, Android-приложений и практических навыков QA.">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>Ичикава — проекты и навыки</title>
+  <link rel="icon" href="assets/razmeriki.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">И</span>Ичикава</a>
+    <nav aria-label="По сайту">
+      <a href="#projects">Проекты</a>
+      <a href="#skills">Навыки</a>
+    </nav>
+    <a class="github-link" href="https://github.com/mirchik2698">GitHub</a>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Личное портфолио</p>
+        <h1 id="intro">Софт для<br>реальной <em>работы.</em></h1>
+        <p class="lede">Развиваю CRM для шинного центра и приложения для Android. Изучаю ручное тестирование на задачах, с которыми сталкиваюсь в работе.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Смотреть проекты</a>
+          <a class="button button-plain" href="#skills">Мои навыки</a>
+        </div>
+        <p class="as-of">Состояние на <time datetime="2026-12-11">11 декабря 2026</time></p>
+      </div>
+      <div class="hero-art" aria-label="Демонстрация Android-проектов">
+        <div class="art-top"><span>Ичикава</span><span>Интерактивное портфолио</span></div>
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+        <div class="guide-portrait" id="intro-demo">
+          <img src="assets/guide.jpg" alt="Аватар Ичикавы в чапане, вышитой дўппи и очках" width="420" height="420" fetchpriority="high">
+          <button type="button" class="start-tour" hidden>Провести по сайту</button>
+        </div>
+        <a class="art-app" href="#razmeriki" id="wheel-demo" hidden>
+          <img src="assets/razmeriki.webp" alt="" width="192" height="192">
+          <strong>Размерики</strong>
+          <small>Шины и диски по автомобилю</small>
+        </a>
+        <div class="shift-demo" id="shift-demo" hidden>
+          <span class="shift-label">Пример смены</span>
+          <strong id="shift-total" aria-live="polite">0 ₽</strong>
+          <span id="shift-count">Записей в журнале — 0</span>
+          <div class="shift-controls">
+            <button type="button" id="add-job">Записать переобувку · 2 200 ₽</button>
+            <button type="button" id="undo-job" disabled>Отменить запись</button>
+          </div>
+        </div>
+        <div class="demo-switch" role="group" aria-label="Выбор демонстрации" hidden>
+          <button type="button" aria-pressed="true" aria-controls="intro-demo">Гид</button>
+          <button type="button" aria-pressed="false" aria-controls="wheel-demo">Размерики</button>
+          <button type="button" aria-pressed="false" aria-controls="shift-demo">Журнал</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects shell" id="projects" aria-labelledby="project-title">
+      <header class="section-head">
+        <div>
+          <p class="eyebrow"><span></span> Из GitHub и с компьютера</p>
+          <h2 id="project-title">Проекты</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Фильтр проектов" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="web" aria-pressed="false">Веб</button>
+          <button type="button" data-filter="android" aria-pressed="false">Android</button>
+          <button type="button" data-filter="other" aria-pressed="false">Другие</button>
+        </div>
+      </header>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+
+      <div class="project-grid">
+        <article class="project featured" id="alavto" data-category="web">
+          <div class="feature-copy">
+            <div class="metadata"><span class="state live">В эксплуатации</span><span>GitHub · ПК</span></div>
+            <h3>АлАвто CRM</h3>
+            <p class="project-intro">Витрина и внутренний учёт для шинного центра с двумя филиалами.</p>
+            <p>В CRM есть заказы с печатью, общая база клиентов, сезонное хранение шин и импорт номенклатуры из Excel. Покупатели могут подбирать шины и диски по параметрам на витрине.</p>
+            <p><strong>В работе.</strong> Автоматический импорт остатков из 1С Fresh требует доступа к данным номенклатуры.</p>
+            <ul class="stack" aria-label="Технологии"><li>FastAPI</li><li>PostgreSQL</li><li>JavaScript</li><li>Docker</li></ul>
+            <div class="project-links">
+              <a href="https://al-avto126.ru/">Витрина АлАвто</a>
+              <a href="https://github.com/mirchik2698/al-avto-crm">Исходники на GitHub</a>
+            </div>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <div class="crm-window">
+              <div class="crm-top"><i></i><i></i><i></i><span>Схема работы CRM</span></div>
+              <img src="assets/alavto.png" alt="" width="784" height="261" loading="lazy">
+              <div class="crm-line"><b>Заказы</b><span>Печать</span></div>
+              <div class="crm-line"><b>Номенклатура</b><span>Импорт Excel</span></div>
+              <div class="crm-line"><b>Хранение шин</b><span>Сезонный учёт</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project-card" id="tirelog" data-category="android">
+          <div class="metadata"><span class="state build">Локальная сборка 1.3</span><span>ПК</span></div>
+          <h3>Журнал шиномонтажа</h3>
+          <p>Офлайн-приложение для учёта работ. Мастер записывает услугу и сумму, при необходимости добавляет клиента. Историю можно открыть за день, неделю, месяц или год.</p>
+          <p class="note">Найдены исходники и отладочный APK от 6 декабря.</p>
+          <ul class="stack" aria-label="Технологии"><li>Android</li><li>Java</li><li>Gradle</li></ul>
+        </article>
+        <article class="project project-card" id="razmeriki" data-category="android">
+          <div class="metadata"><span class="state build">Локальная версия 1.0</span><span>ПК · GitHub</span></div>
+          <h3>Размерики</h3>
+          <p>Подбор шин и дисков по модели автомобиля и году выпуска. В карточках есть заводские и альтернативные размеры, разболтовка и вылет диска.</p>
+          <p class="note">Каталог расширяется. Репозиторий для APK на GitHub пока пуст.</p>
+          <ul class="stack" aria-label="Технологии"><li>Android</li><li>Kotlin</li><li>Jetpack Compose</li></ul>
+        </article>
+
+        <article class="project project-card demos-card" data-category="web">
+          <div class="metadata"><span class="state build">Демонстрации</span><span>ПК</span></div>
+          <h3>Витрины шинных магазинов</h3>
+          <p>Локальный комплект из 10 демосайтов. На страницах есть услуги, галерея и демонстрационный подбор шин и дисков.</p>
+          <details>
+            <summary>Показать скриншот</summary>
+            <figure>
+              <img src="assets/demos.png" alt="Обзор десяти демонстрационных витрин с тестовыми карточками магазинов" width="1366" height="900" loading="lazy">
+              <figcaption>Локальная страница со списком витрин и тестовыми данными.</figcaption>
+            </figure>
+          </details>
+        </article>
+        <article class="project project-card" data-category="web">
+          <div class="metadata"><span class="state">Исходники</span><span>GitHub</span></div>
+          <h3>VanGhogVPN</h3>
+          <p>Лендинг и Telegram-бот. По README бот принимает заявки, а выдача доступа выполняется вручную. Работа сервиса не проверена.</p>
+          <ul class="stack" aria-label="Технологии"><li>Python</li><li>Telegram</li><li>HTML</li></ul>
+          <div class="project-links"><a href="https://github.com/mirchik2698/vanghog-vpn">Исходники на GitHub</a></div>
+        </article>
+
+        <article class="project project-card" data-category="other">
+          <div class="metadata"><span class="state">Прототип</span><span>ПК</span></div>
+          <h3>Razgon 2D Studio</h3>
+          <p>Инструменты для покадрового рендера анимированных историй. В локальном проекте есть браузерный проигрыватель и пример истории Charchoq.</p>
+          <ul class="stack" aria-label="Технологии"><li>Node.js</li><li>Canvas</li><li>Three.js</li></ul>
+        </article>
+        <article class="project project-card" data-category="other">
+          <div class="metadata"><span class="state">Подготовка контента</span><span>ПК · заметки</span></div>
+          <h3>bilimchi</h3>
+          <p>Образовательный проект для коротких роликов об ИТ на узбекском. Есть сценарии, персонаж и первые пробы анимации. На компьютере найден прототип страницы.</p>
+        </article>
+        <article class="project project-card" data-category="other">
+          <div class="metadata"><span class="state">По заметкам проекта</span></div>
+          <h3>Hermes</h3>
+          <p>Telegram-ассистент для новостных дайджестов. Настраивался через OpenRouter. Текущий запуск после последней настройки не проверен.</p>
+          <ul class="stack" aria-label="Технологии"><li>Telegram</li><li>OpenRouter</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="skills-intro">
+          <p class="eyebrow"><span></span> Практика и обучение</p>
+          <h2 id="skills-title">Что я умею</h2>
+          <p>Разбираю реальные задачи шинного центра, формулирую требования и проверяю, как изменения работают в пользовательских сценариях.</p>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <h3>Ручное тестирование</h3>
+            <p>Начальный уровень. Составляю позитивные и негативные проверки, проверяю граничные значения и описываю дефекты с шагами и ожидаемым результатом.</p>
+            <p class="skill-example">Пример из практики QA — проверить границы возраста 17, 18, 100 и 101 год в форме регистрации.</p>
+          </article>
+          <article>
+            <h3>API и данные</h3>
+            <p>Смотрю запросы и ответы во вкладке Network в DevTools. Выполняю базовые запросы в Postman и пишу простые SQL-запросы.</p>
+            <p class="skill-example">Рабочий сценарий — проверить, появилась ли позиция в каталоге после загрузки Excel.</p>
+          </article>
+          <article>
+            <h3>Доработка продуктов</h3>
+            <p>Описываю сценарии для CRM и Android-приложений, проверяю результат на устройствах. Работаю с Git и GitHub при проверке изменений.</p>
+            <p class="skill-example">Пример из АлАвто — проверить, что длинное название в заказе переносится при печати, а количество остаётся читаемым.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">И</span>Ичикава</a>
+    <a class="github-link" href="https://github.com/mirchik2698">mirchik2698 на GitHub</a>
+  </footer>
+  <aside class="tour" aria-label="Путеводитель по сайту" hidden>
+    <section class="tour-panel" id="tour-panel" aria-labelledby="tour-title" hidden>
+      <div class="tour-head">
+        <img src="assets/guide.jpg" alt="" width="48" height="48">
+        <div><strong>Ичикава</strong><small id="tour-step"></small></div>
+        <button id="tour-close" type="button" aria-label="Закрыть путеводитель">×</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="tour-title"></h2><p id="tour-description"></p>
+      </div>
+      <div class="tour-actions"><button type="button" id="tour-back">Назад</button><button type="button" id="tour-next">Дальше</button></div>
+    </section>
+    <button type="button" id="tour-launch" aria-expanded="false" aria-controls="tour-panel">
+      <img src="assets/guide.jpg" alt="" width="38" height="38"> Гид по сайту
+    </button>
+  </aside>
+</body>
+</html>
